@@ -6,7 +6,7 @@ pipeline {
             steps {
                 script {
                     withDockerRegistry(credentialsId: 'docker-cred', toolName: 'docker') {
-                        sh "docker build -t shaikmustafa77/shippingservice:latest ."
+                        sh "docker build -t priya3ammu/kproject2:shippingservice ."
                     }
                 }
             }
@@ -16,7 +16,7 @@ pipeline {
             steps {
                 script {
                     withDockerRegistry(credentialsId: 'docker-cred', toolName: 'docker') {
-                        sh "docker push shaikmustafa77/shippingservice:latest "
+                        sh "docker push priya3ammu/kproject2:shippingservice"
                     }
                 }
             }
